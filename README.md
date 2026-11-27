@@ -1,6 +1,6 @@
 # TREND PYTHON
 
-A LITTLE TUTORIAL BY AKU GUEH
+A LITTLE TUTORIAL BY AKU
   1. Instal jdk python versi 3.10.11 di https://www.python.org/ftp/python/3.10.10/python-3.10.10-amd64.exe (harus versi itu krna library yg diperlukan optimal di versi itu)
   2. klik jdk pythonnya terus install n modify by intuisi kalian ae seh aoewkaowk.... YG TERPENTING!! centang add python to environment variables
   3. Kalau sudh install jdk coba cek di cmd, ketik python --version, jika muncul tulisan Python 3.10.11 berarti udh keinstal
