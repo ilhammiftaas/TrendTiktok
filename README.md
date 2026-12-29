@@ -1,4 +1,4 @@
-# Kicaw Mania — Computer Vision & Gesture Recognition (Python)
+# Trend Tiktok — Computer Vision & Gesture Recognition (Python)
 
 Aplikasi **Computer Vision *real-time*** berbasis **Python**, **OpenCV**, dan **MediaPipe** untuk mendeteksi pose wajah-tangan sebagai pemicu pemutaran video (*video trigger*) serta pengenalan kombinasi gestur 5 jari menjadi keluaran suara berbahasa Indonesia (*text-to-speech*).
 
