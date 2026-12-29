@@ -1,0 +1,25 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated audio output (temporary TTS files)
+*.mp3
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+
+# OS & temporary files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+*~
